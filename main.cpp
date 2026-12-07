@@ -102,7 +102,7 @@ private:
             Carte* cAdvesar = cartiAdversar.front();
             cartiAdversar.pop();
             masa.push(cAdvesar);
-            cout << "Tu ai pus: " << cJucator->eticheta() << " | Botul a pus: " << cAdvesar->eticheta() << endl;
+            cout << endl << "Tu ai pus: " << cJucator->eticheta() << " | Botul a pus: " << cAdvesar->eticheta() << endl;
             if (cJucator->putere() > cAdvesar->putere()) {
                 cout << "Castigi runda! Iei " << masa.size() << " carti." << endl;
                 golesteStivaInCoada(cartiJucator);
